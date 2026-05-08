@@ -57,8 +57,8 @@ All for free, accessible from any web browser.
 ### Setup
 1. Clone the repository:
    ```bash
-   git clone https://github.com/TusharD005/edumentor-ai.git
-   cd edumentor-ai
+   git clone https://github.com/TusharD005/edumentor-a.git
+   cd edumentor-a
    ```
 2. Open `index.html` in your browser
 3. Click the ⚙️ settings button to enter your Gemini API key
@@ -69,7 +69,7 @@ All for free, accessible from any web browser.
 ## 📁 Project Structure
 
 ```
-edumentor-ai/
+edumentor-a/
 ├── index.html          # Landing page
 ├── dashboard.html      # Learning dashboard
 ├── chat.html           # AI Chatbot tutor
