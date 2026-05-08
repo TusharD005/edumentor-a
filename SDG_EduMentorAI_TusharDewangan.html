@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SDG_EduMentorAI_TusharDewangan</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;font-size:11pt;line-height:1.7;color:#1e293b;max-width:800px;margin:0 auto;padding:40px 50px;background:white}
+@media print{body{padding:20px 30px;font-size:10.5pt}h1{font-size:22pt!important}.page-break{page-break-before:always}.no-break{page-break-inside:avoid}img{max-height:350px!important}}
+
+/* Cover */
+.cover{text-align:center;padding:80px 20px 60px;border-bottom:3px solid #3b82f6;margin-bottom:40px}
+.cover-sdg{display:inline-block;background:linear-gradient(135deg,#dc2626,#ef4444);color:white;padding:8px 24px;border-radius:30px;font-size:11pt;font-weight:600;margin-bottom:20px}
+.cover h1{font-size:28pt;font-weight:900;background:linear-gradient(135deg,#1e40af,#7c3aed);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:8px;line-height:1.2}
+.cover h2{font-size:14pt;font-weight:400;color:#64748b;margin-bottom:30px}
+.cover-meta{font-size:10pt;color:#94a3b8;line-height:2}
+.cover-meta strong{color:#475569}
+
+/* Headings */
+h2{font-size:16pt;font-weight:800;color:#1e40af;margin-top:36px;margin-bottom:12px;padding-bottom:6px;border-bottom:2px solid #dbeafe}
+h3{font-size:13pt;font-weight:700;color:#1e3a8a;margin-top:24px;margin-bottom:8px}
+h4{font-size:11pt;font-weight:600;color:#334155;margin-top:16px;margin-bottom:6px}
+
+/* Text */
+p{margin-bottom:10px;text-align:justify}
+strong{color:#1e293b}
+em{color:#475569}
+
+/* Lists */
+ul,ol{margin:8px 0 12px 24px}
+li{margin-bottom:4px}
+li strong{color:#1e40af}
+
+/* Table of Contents */
+.toc{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:20px 24px;margin:20px 0 30px}
+.toc h3{color:#1e40af;margin-top:0;margin-bottom:12px;font-size:12pt}
+.toc ol{margin:0;padding-left:20px}
+.toc li{margin-bottom:3px;color:#475569;font-size:10pt}
+
+/* Tables */
+table{width:100%;border-collapse:collapse;margin:12px 0 16px;font-size:10pt}
+th{background:#1e40af;color:white;padding:8px 12px;text-align:left;font-weight:600}
+td{padding:7px 12px;border-bottom:1px solid #e2e8f0}
+tr:nth-child(even){background:#f8fafc}
+tr:hover{background:#eff6ff}
+
+/* Code */
+code{background:#f1f5f9;padding:2px 6px;border-radius:4px;font-family:'JetBrains Mono',monospace;font-size:9pt;color:#7c3aed}
+pre{background:#0f172a;color:#e2e8f0;padding:16px;border-radius:8px;overflow-x:auto;margin:12px 0;font-size:9pt;line-height:1.5}
+pre code{background:none;color:inherit;padding:0}
+
+/* Images */
+.screenshot{margin:16px 0;text-align:center;page-break-inside:avoid}
+.screenshot img{max-width:100%;max-height:400px;border-radius:8px;border:1px solid #e2e8f0;box-shadow:0 4px 12px rgba(0,0,0,0.1)}
+.screenshot .caption{font-size:9pt;color:#64748b;margin-top:6px;font-style:italic}
+
+/* Callout boxes */
+.callout{background:#eff6ff;border-left:4px solid #3b82f6;padding:12px 16px;border-radius:0 8px 8px 0;margin:12px 0;font-size:10pt}
+.callout.green{background:#f0fdf4;border-left-color:#22c55e}
+.callout.purple{background:#faf5ff;border-left-color:#8b5cf6}
+
+/* Info box */
+.info-box{background:linear-gradient(135deg,#eff6ff,#faf5ff);border:1px solid #dbeafe;border-radius:8px;padding:16px 20px;margin:16px 0}
+
+/* Footer */
+.footer{text-align:center;margin-top:40px;padding-top:20px;border-top:2px solid #e2e8f0;color:#94a3b8;font-size:9pt}
+
+/* Diagram */
+.flow-diagram{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:16px;margin:12px 0;font-family:monospace;font-size:9pt;text-align:center;white-space:pre;line-height:1.8}
+</style>
+</head>
+<body>
+
+<!-- COVER PAGE -->
+<div class="cover">
+  <div class="cover-sdg">🌍 UN Sustainable Development Goal 4</div>
+  <h1>EduMentor AI</h1>
+  <h2>AI-Powered Personalized Learning Platform</h2>
+  <p style="font-size:12pt;color:#475569;margin-bottom:30px">Artificial Intelligence Final Project — Capstone Submission</p>
+  <div class="cover-meta">
+    <strong>Student Name:</strong> Tushar Dewangan<br>
+    <strong>GitHub Repository:</strong> <a href="https://github.com/TusharD005/edumentor-a" style="color:#3b82f6">github.com/TusharD005/edumentor-a</a><br>
+    <strong>Date:</strong> May 2026
+  </div>
+</div>
+
+<!-- TABLE OF CONTENTS -->
+<div class="toc">
+  <h3>📋 Table of Contents</h3>
+  <ol>
+    <li>Selected SDG and Reason for Selection</li>
+    <li>Problem Statement</li>
+    <li>Project Objective</li>
+    <li>Proposed Solution</li>
+    <li>Project Features</li>
+    <li>Technology Stack</li>
+    <li>Application Screenshots (Proof of Work)</li>
+    <li>Open Source Repository</li>
+    <li>Future Scope</li>
+  </ol>
+</div>
+
+<!-- SECTION 1 -->
+<h2>1. Selected SDG and Reason for Selection</h2>
+
+<h3>Selected SDG: Goal 4 — Quality Education</h3>
+
+<p><strong>What SDG 4 focuses on:</strong><br>
+United Nations Sustainable Development Goal 4 aims to <em>"Ensure inclusive and equitable quality education and promote lifelong learning opportunities for all"</em> by 2030. It addresses access to education at all levels, the quality of education provided, and the availability of trained teachers and adequate facilities.</p>
+
+<p><strong>Why this issue is important:</strong><br>
+Education is the foundation of individual empowerment and societal progress. Without quality education, poverty cycles continue, economic inequality widens, and communities are unable to develop sustainable solutions to their challenges. Despite progress, major disparities persist globally:</p>
+
+<ul>
+  <li><strong>617 million children</strong> worldwide lack minimum proficiency in reading and mathematics (UNESCO, 2023)</li>
+  <li><strong>244 million children</strong> between ages 6–18 are out of school globally</li>
+  <li>Less than <strong>40%</strong> of girls in Sub-Saharan Africa complete lower secondary school</li>
+  <li>The COVID-19 pandemic caused the <strong>largest disruption to education in history</strong>, affecting 1.6 billion learners</li>
+</ul>
+
+<p>Quality education is not just about access — it's about ensuring that every student receives <strong>personalized, effective instruction</strong> that helps them understand and retain knowledge. Traditional one-size-fits-all classroom models fail many students, and private tutoring is expensive and inaccessible to the vast majority of learners worldwide.</p>
+
+<p><strong>Why I chose this SDG:</strong><br>
+As a student myself, I understand the challenges of learning without adequate support. Many students struggle silently because they don't have access to a personal tutor who can explain concepts in a way they understand. With the rapid advancement of AI technology, particularly Large Language Models (LLMs) like Google Gemini, we now have the ability to provide <strong>free, personalized, 24/7 tutoring</strong> to any student with internet access. This is a powerful opportunity to directly address SDG 4.</p>
+
+<!-- SECTION 2 -->
+<h2>2. Problem Statement</h2>
+
+<h3>What is the problem?</h3>
+<p>Millions of students globally lack access to <strong>personalized, quality tutoring</strong>. Traditional education follows a rigid, one-size-fits-all approach where a single teacher must cater to an entire classroom of students with varying learning speeds, styles, and comprehension levels. Students who need extra help are left behind, while those who learn faster are not adequately challenged.</p>
+
+<h3>Where does this problem exist?</h3>
+<p>This problem exists <strong>everywhere</strong> — from developing nations where teacher-to-student ratios can exceed 1:80, to developed countries where private tutoring costs $40–100 per hour, making it a privilege for wealthy families. The issue is particularly severe in:</p>
+<ul>
+  <li><strong>Rural and remote areas</strong> with limited educational infrastructure</li>
+  <li><strong>Low-income communities</strong> where families cannot afford supplementary education</li>
+  <li><strong>Post-pandemic learning environments</strong> where students have accumulated significant learning gaps</li>
+  <li><strong>Self-learners and adult learners</strong> who don't have formal institutional support</li>
+</ul>
+
+<h3>Who is affected?</h3>
+<ul>
+  <li><strong>Students (K-12 and higher education)</strong> who struggle with concepts and have no one to ask</li>
+  <li><strong>Parents</strong> who cannot afford private tutoring for their children</li>
+  <li><strong>Teachers</strong> who are overburdened and cannot give individual attention to every student</li>
+  <li><strong>Self-taught learners</strong> who lack structured guidance and feedback mechanisms</li>
+  <li><strong>Students in developing countries</strong> where access to qualified teachers is limited</li>
+</ul>
+
+<h3>Why is it serious?</h3>
+<ul>
+  <li>Students who fall behind early rarely catch up, creating a <strong>cumulative learning deficit</strong></li>
+  <li>Poor educational outcomes lead to <strong>limited career opportunities</strong> and perpetuate poverty cycles</li>
+  <li>The <strong>global learning crisis</strong> threatens economic growth — the World Bank estimates learning poverty could cost countries up to <strong>$10 trillion in future earnings</strong></li>
+  <li>Without personalized support, students lose motivation, develop <strong>negative attitudes toward learning</strong>, and drop out of school</li>
+</ul>
+
+<h3>What could happen if it is not solved?</h3>
+<p>If this problem is not addressed, the gap between well-resourced and under-resourced students will continue to <strong>widen exponentially</strong>. Millions of potential scientists, engineers, and innovators will never realize their capabilities. Countries will fail to meet their SDG 4 targets by 2030. The <strong>digital divide</strong> will deepen as technology-enabled learning becomes standard but remains inaccessible to many.</p>
+
+<!-- SECTION 3 -->
+<h2>3. Project Objective</h2>
+
+<p>The objective of <strong>EduMentor AI</strong> is to provide a <strong>free, AI-powered personalized learning platform</strong> that acts as an intelligent tutor for students of all levels. The platform leverages Google's Gemini AI to:</p>
+
+<ol>
+  <li><strong>Provide instant, personalized explanations</strong> — Students can ask any academic question and receive clear, detailed answers tailored to their level of understanding</li>
+  <li><strong>Generate adaptive quizzes</strong> — AI creates customized multiple-choice quizzes on any topic at varying difficulty levels, helping students test and reinforce their knowledge</li>
+  <li><strong>Recommend curated learning resources</strong> — The platform suggests the best videos, articles, courses, and exercises from reputable educational platforms</li>
+  <li><strong>Track learning progress</strong> — Visual analytics, charts, streaks, and achievements help students stay motivated and understand their growth</li>
+  <li><strong>Make learning accessible</strong> — The entire platform runs in a web browser with no installation required, making it accessible to anyone with internet access</li>
+</ol>
+
+<div class="callout green">
+  <strong>In essence,</strong> EduMentor AI democratizes access to quality tutoring by making AI-powered personalized education free and available to every student, everywhere.
+</div>
+
+<!-- SECTION 4 -->
+<h2>4. Proposed Solution</h2>
+
+<h3>What is EduMentor AI?</h3>
+<p>EduMentor AI is a <strong>web-based AI learning platform</strong> consisting of 6 interconnected pages, each serving a specific educational purpose. The platform uses Google's Gemini 2.0 Flash AI model to provide intelligent tutoring, quiz generation, and resource recommendation capabilities.</p>
+
+<h3>How does the system work?</h3>
+
+<div class="flow-diagram">
+Student visits EduMentor AI
+        ↓
+Selects a subject/topic of interest
+        ↓
+┌──────────────────────────────────────────┐
+│  Option 1: AI Chatbot Tutor             │ → Ask questions → Gemini AI responds
+│  Option 2: AI Quiz Generator            │ → Select topic + difficulty → AI generates quiz
+│  Option 3: Resource Finder              │ → Search topic → AI recommends resources
+└──────────────────────────────────────────┘
+        ↓
+Progress is tracked and stored locally
+        ↓
+Dashboard shows stats, streaks, and achievements
+</div>
+
+<h3>How it helps solve the problem:</h3>
+<ul>
+  <li><strong>24/7 Availability</strong> — Unlike human tutors, the AI is available anytime</li>
+  <li><strong>Zero Cost</strong> — The platform is completely free to use</li>
+  <li><strong>Personalized</strong> — Each student gets unique responses based on their questions</li>
+  <li><strong>Multi-Subject</strong> — Covers Mathematics, Science, Physics, Chemistry, Biology, Computer Science, English, History, and more</li>
+  <li><strong>Self-Assessment</strong> — AI-generated quizzes help students identify knowledge gaps</li>
+  <li><strong>Motivation</strong> — Streaks, achievements, and progress tracking keep students engaged</li>
+</ul>
+
+<h3>Who will use the application?</h3>
+<ul>
+  <li><strong>School students (grades 6–12)</strong> who need help understanding concepts</li>
+  <li><strong>College/university students</strong> seeking explanations on complex topics</li>
+  <li><strong>Self-learners</strong> teaching themselves new subjects</li>
+  <li><strong>Teachers</strong> who want to generate quiz questions for their students</li>
+  <li><strong>Parents</strong> looking for a free educational tool for their children</li>
+</ul>
+
+<!-- SECTION 5 -->
+<div class="page-break"></div>
+<h2>5. Project Features</h2>
+
+<h3>5.1 Landing Page / Homepage</h3>
+<p>The landing page introduces EduMentor AI with an animated hero section, SDG 4 information cards explaining the problem, solution, and impact, and a features showcase. It includes a clear call-to-action guiding users to start their learning journey.</p>
+
+<h3>5.2 AI Chatbot Tutor</h3>
+<p>The core feature of the platform. Students can select from 9 academic subjects (Mathematics, Science, English, History, Computer Science, Physics, Chemistry, Biology, General) and ask any question. The AI provides detailed, educational explanations with examples, analogies, and formatted responses. Chat history is preserved, and students can start multiple chat sessions on different topics.</p>
+
+<h3>5.3 AI Quiz Generator</h3>
+<p>Students enter a topic, select a difficulty level (Easy, Medium, Hard), and choose the number of questions (3, 5, or 10). The AI generates unique multiple-choice questions with four options each. After answering, students see immediate feedback with correct/wrong indicators and explanations. A score summary with percentage is shown at the end, with confetti animation for good performance.</p>
+
+<h3>5.4 Learning Resources</h3>
+<p>Students can search for any topic, and the AI recommends 6 curated learning resources including videos, articles, exercises, and courses from platforms like Khan Academy, Coursera, YouTube, and MIT OpenCourseWare. Resources can be filtered by type and bookmarked for later access.</p>
+
+<h3>5.5 Progress Dashboard</h3>
+<p>A comprehensive dashboard showing stats cards (total chat sessions, quizzes taken, accuracy percentage, learning streak), quick actions, activity feed, achievements/badges for milestones, and educational study tips.</p>
+
+<h3>5.6 Progress Analytics</h3>
+<p>Detailed analytics page with quiz score trend charts (Chart.js line chart), subject performance comparison bars, a 28-day streak calendar, visual achievements grid, and data export/import functionality.</p>
+
+<h3>5.7 Dark/Light Mode</h3>
+<p>A premium theme toggle that switches between dark mode (default) and light mode, with smooth CSS transitions and persistent preference storage using LocalStorage.</p>
+
+<!-- SECTION 6 -->
+<h2>6. Technology Stack</h2>
+
+<table>
+  <tr><th>Technology</th><th>Version</th><th>Purpose</th></tr>
+  <tr><td><strong>HTML5</strong></td><td>—</td><td>Semantic page structure and content</td></tr>
+  <tr><td><strong>CSS3</strong></td><td>—</td><td>Styling, animations, glassmorphism, responsive design</td></tr>
+  <tr><td><strong>JavaScript (ES6+)</strong></td><td>—</td><td>Application logic, DOM manipulation, API integration</td></tr>
+  <tr><td><strong>Google Gemini AI</strong></td><td>2.0 Flash</td><td>AI chatbot, quiz generation, resource recommendations</td></tr>
+  <tr><td><strong>Chart.js</strong></td><td>4.4.4 (CDN)</td><td>Interactive data visualization for progress analytics</td></tr>
+  <tr><td><strong>Google Fonts</strong></td><td>Inter</td><td>Typography</td></tr>
+  <tr><td><strong>LocalStorage API</strong></td><td>—</td><td>Client-side data persistence (no backend needed)</td></tr>
+  <tr><td><strong>Git &amp; GitHub</strong></td><td>—</td><td>Version control and source code hosting</td></tr>
+</table>
+
+<div class="info-box">
+  <h4>AI / NLP Technology:</h4>
+  <ul>
+    <li><strong>Generative AI:</strong> Google Gemini 2.0 Flash API (free tier)</li>
+    <li><strong>System Prompts:</strong> Custom-engineered prompts for tutor mode, quiz generation mode, and resource recommendation mode</li>
+    <li><strong>Response Parsing:</strong> JSON parsing for structured quiz and resource data</li>
+  </ul>
+  <h4 style="margin-top:10px">Architecture:</h4>
+  <ul>
+    <li><strong>Pure client-side</strong> — No backend server required</li>
+    <li><strong>Static site</strong> — Can be hosted on GitHub Pages, Netlify, or any static hosting</li>
+    <li><strong>Modular code</strong> — Separated into 7 JS files and 7 CSS files for maintainability</li>
+  </ul>
+</div>
+
+<!-- SECTION 7 -->
+<div class="page-break"></div>
+<h2>7. Application Screenshots (Proof of Work)</h2>
+
+<h3>7.1 Landing Page</h3>
+<p>The hero section features an animated gradient background with floating particle effects, SDG 4 badge, gradient text, call-to-action buttons, and feature showcase.</p>
+<div class="screenshot no-break">
+  <img src="screenshots/01_landing.png" alt="Landing Page">
+  <div class="caption">Figure 1: Landing Page — Hero section with SDG 4 badge and feature icons</div>
+</div>
+
+<h3>7.2 Dashboard</h3>
+<p>Welcome banner with personalized greeting, stats cards, quick action cards, activity feed, learning tips, and achievements section.</p>
+<div class="screenshot no-break">
+  <img src="screenshots/02_dashboard.png" alt="Dashboard">
+  <div class="caption">Figure 2: Dashboard — Stats, quick actions, and personalization</div>
+</div>
+
+<h3>7.3 AI Chatbot Tutor</h3>
+<p>Split layout with subject sidebar (9 subjects), chat history panel, welcome message, suggestion chips, and message input area.</p>
+<div class="screenshot no-break">
+  <img src="screenshots/03_chat.png" alt="AI Chat Tutor">
+  <div class="caption">Figure 3: AI Chatbot Tutor — Subject selection and chat interface</div>
+</div>
+
+<div class="page-break"></div>
+
+<h3>7.4 AI Quiz Generator</h3>
+<p>Quiz setup form with subject dropdown, topic input, difficulty selector (Easy/Medium/Hard), and question count. Includes quiz history section.</p>
+<div class="screenshot no-break">
+  <img src="screenshots/04_quiz.png" alt="Quiz Generator">
+  <div class="caption">Figure 4: AI Quiz Generator — Topic, difficulty, and question setup</div>
+</div>
+
+<h3>7.5 Learning Resources</h3>
+<p>Search interface with filter pills (All, Videos, Articles, Exercises, Courses), resource cards, and bookmarks section.</p>
+<div class="screenshot no-break">
+  <img src="screenshots/05_resources.png" alt="Learning Resources">
+  <div class="caption">Figure 5: Learning Resources — AI-powered search and filters</div>
+</div>
+
+<h3>7.6 Progress Tracking</h3>
+<p>Overview stats, quiz score trend chart (Chart.js), subject performance bars, streak calendar, and achievements grid.</p>
+<div class="screenshot no-break">
+  <img src="screenshots/06_progress.png" alt="Progress Tracking">
+  <div class="caption">Figure 6: Progress Analytics — Charts, streaks, and achievements</div>
+</div>
+
+<div class="page-break"></div>
+
+<h3>7.7 Dark/Light Mode</h3>
+<p>The application supports both dark and light themes with smooth CSS transitions, demonstrating responsive theming across all pages.</p>
+<div class="screenshot no-break">
+  <img src="screenshots/07_lightmode.png" alt="Light Mode">
+  <div class="caption">Figure 7: Theme Toggle — Light mode demonstration</div>
+</div>
+
+<!-- SECTION 8 -->
+<h2>8. Open Source Repository</h2>
+
+<div class="callout">
+  <strong>🔗 GitHub Repository:</strong> <a href="https://github.com/TusharD005/edumentor-a" style="color:#1e40af">https://github.com/TusharD005/edumentor-a</a>
+</div>
+
+<p>The repository contains:</p>
+<ul>
+  <li>✅ Complete source code (22 files, ~95KB)</li>
+  <li>✅ README.md with setup instructions</li>
+  <li>✅ .gitignore for clean version control</li>
+  <li>✅ All HTML, CSS, and JavaScript files</li>
+  <li>✅ Application screenshots</li>
+  <li>✅ Project submission report</li>
+</ul>
+
+<h3>How to Run:</h3>
+<ol>
+  <li>Clone the repository: <code>git clone https://github.com/TusharD005/edumentor-a.git</code></li>
+  <li>Open <code>index.html</code> in any modern web browser</li>
+  <li>The Gemini API key is pre-configured — the app works immediately</li>
+  <li>No installation, no npm, no build tools required</li>
+</ol>
+
+<!-- SECTION 9 -->
+<h2>9. Future Scope</h2>
+
+<p>EduMentor AI has significant potential for future enhancement:</p>
+
+<h3>Short-term Improvements</h3>
+<ol>
+  <li><strong>Voice Interface</strong> — Add speech-to-text and text-to-speech capabilities for hands-free learning, making the platform accessible to visually impaired students</li>
+  <li><strong>Multi-language Support</strong> — Translate the interface and AI responses into Hindi, Spanish, French, and other languages to serve non-English speaking students</li>
+  <li><strong>Offline Mode</strong> — Implement service workers and on-device AI models to enable learning without internet connectivity</li>
+</ol>
+
+<h3>Medium-term Enhancements</h3>
+<ol start="4">
+  <li><strong>Mobile Application</strong> — Develop native Android and iOS applications using React Native or Flutter for better mobile experience</li>
+  <li><strong>Collaborative Learning</strong> — Add study groups, shared notes, peer discussions, and collaborative quiz competitions</li>
+  <li><strong>Teacher Dashboard</strong> — Create a separate interface for teachers to assign topics, create custom quizzes, and monitor student progress</li>
+  <li><strong>Adaptive Learning Paths</strong> — Use ML algorithms to analyze student performance patterns and automatically suggest optimal learning sequences</li>
+</ol>
+
+<h3>Long-term Vision</h3>
+<ol start="8">
+  <li><strong>LMS Integration</strong> — Connect with Learning Management Systems like Moodle, Google Classroom, and Canvas for seamless institutional adoption</li>
+  <li><strong>Advanced Analytics</strong> — Implement predictive models that identify at-risk students before they fall behind, enabling early intervention</li>
+  <li><strong>AR/VR Learning</strong> — Integrate augmented and virtual reality experiences for immersive learning in subjects like science, geography, and history</li>
+  <li><strong>Blockchain Certificates</strong> — Issue verifiable digital certificates for completed learning milestones</li>
+  <li><strong>Gamification Engine</strong> — Full leaderboards, XP system, daily challenges, and multiplayer quiz competitions to maximize engagement</li>
+</ol>
+
+<div class="callout purple">
+  <strong>Scalability:</strong> The platform's architecture (pure client-side with API integration) makes it inherently scalable. By migrating to a serverless backend (Firebase/Supabase), it could serve millions of students simultaneously while maintaining zero infrastructure costs through free-tier cloud services.
+</div>
+
+<!-- CONCLUSION -->
+<h2>Conclusion</h2>
+
+<p><strong>EduMentor AI</strong> demonstrates how Artificial Intelligence can be leveraged to address one of humanity's most pressing challenges — equitable access to quality education. By combining the power of Google's Gemini AI with a modern, user-friendly web interface, this platform provides <strong>free, personalized tutoring</strong> that adapts to each student's needs.</p>
+
+<p>The project directly contributes to <strong>UN SDG 4: Quality Education</strong> by:</p>
+<ul>
+  <li>✅ Making quality tutoring <strong>accessible</strong> to all students regardless of economic status</li>
+  <li>✅ Providing <strong>personalized</strong> learning experiences through AI</li>
+  <li>✅ Enabling <strong>self-assessment</strong> through adaptive quizzes</li>
+  <li>✅ Recommending <strong>curated resources</strong> for deeper learning</li>
+  <li>✅ Tracking <strong>progress</strong> to maintain motivation and accountability</li>
+</ul>
+
+<p>With future enhancements in mobile access, multi-language support, and institutional integration, EduMentor AI has the potential to positively impact millions of learners worldwide.</p>
+
+<!-- FOOTER -->
+<div class="footer">
+  <p><strong>SDG_EduMentorAI_TusharDewangan</strong> — Submitted May 2026</p>
+  <p>GitHub: <a href="https://github.com/TusharD005/edumentor-a" style="color:#3b82f6">github.com/TusharD005/edumentor-a</a></p>
+</div>
+
+</body>
+</html>
