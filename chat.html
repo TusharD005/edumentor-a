@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EduMentor AI Tutor - Ask any academic question and get instant AI-powered explanations.">
+  <title>AI Tutor — EduMentor AI</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/chat.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand"><div class="brand-icon">🎓</div><span>EduMentor AI</span></a>
+    <div class="nav-links">
+      <a href="dashboard.html" class="nav-link">📊 Dashboard</a>
+      <a href="chat.html" class="nav-link active">🤖 AI Tutor</a>
+      <a href="quiz.html" class="nav-link">📝 Quizzes</a>
+      <a href="resources.html" class="nav-link">📚 Resources</a>
+      <a href="progress.html" class="nav-link">📈 Progress</a>
+    </div>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()">🌙</button>
+      <button class="btn btn-ghost" onclick="showApiKeyModal()">⚙️</button>
+      <div class="nav-hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+
+  <div class="page-container">
+    <div class="chat-layout">
+      <!-- Sidebar -->
+      <aside class="chat-sidebar">
+        <div class="chat-sidebar-header">
+          <button class="btn btn-primary w-full" onclick="newChat()">✨ New Chat</button>
+        </div>
+        <div class="subject-selector" id="subjectSelector"></div>
+        <div class="chat-sidebar-list" id="chatList"></div>
+      </aside>
+
+      <!-- Main Chat -->
+      <main class="chat-main">
+        <div class="chat-header">
+          <div class="chat-subject-badge">
+            <button class="sidebar-toggle btn btn-ghost" onclick="toggleSidebar()">☰</button>
+            <span class="badge badge-primary">🤖 AI Tutor</span>
+            <span style="font-size:var(--text-sm);color:var(--text-secondary)">Powered by Gemini AI</span>
+          </div>
+          <button class="btn btn-ghost" onclick="newChat()">✨ New</button>
+        </div>
+
+        <div class="chat-messages" id="chatMessages">
+          <div class="chat-welcome">
+            <div class="chat-welcome-icon">🤖</div>
+            <h2 class="chat-welcome-title">Hello! I'm your AI Tutor</h2>
+            <p class="chat-welcome-text">Ask me anything about any subject. I'll explain concepts clearly, help you study, and make learning fun! Select a subject from the sidebar to get started.</p>
+          </div>
+        </div>
+
+        <div class="chat-input-area">
+          <div class="chat-suggestions" id="suggestions">
+            <button class="suggestion-chip" onclick="useSuggestion(this.textContent)">Explain photosynthesis</button>
+            <button class="suggestion-chip" onclick="useSuggestion(this.textContent)">How do quadratic equations work?</button>
+            <button class="suggestion-chip" onclick="useSuggestion(this.textContent)">What is machine learning?</button>
+          </div>
+          <div class="chat-input-wrapper">
+            <textarea class="chat-input" id="chatInput" placeholder="Ask me anything..." rows="1"></textarea>
+            <button class="chat-send-btn" id="sendBtn" onclick="sendMessage()" title="Send">➤</button>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/chat.js"></script>
+</body>
+</html>

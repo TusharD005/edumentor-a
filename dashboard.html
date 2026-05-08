@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EduMentor AI Dashboard - Track your learning progress, view stats, and access quick actions.">
+  <title>Dashboard — EduMentor AI</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+  <div class="animated-bg"></div>
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand"><div class="brand-icon">🎓</div><span>EduMentor AI</span></a>
+    <div class="nav-links">
+      <a href="dashboard.html" class="nav-link active">📊 Dashboard</a>
+      <a href="chat.html" class="nav-link">🤖 AI Tutor</a>
+      <a href="quiz.html" class="nav-link">📝 Quizzes</a>
+      <a href="resources.html" class="nav-link">📚 Resources</a>
+      <a href="progress.html" class="nav-link">📈 Progress</a>
+    </div>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()">🌙</button>
+      <button class="btn btn-ghost" onclick="showApiKeyModal()">⚙️</button>
+      <div class="nav-hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+
+  <div class="page-container">
+    <div class="page-content">
+      <!-- Welcome Banner -->
+      <div class="welcome-banner slide-up">
+        <h1 class="welcome-title" id="welcomeTitle">Welcome back! 👋</h1>
+        <p class="welcome-text">Ready to continue your learning journey? Pick up where you left off or start something new.</p>
+        <a href="chat.html" class="btn" style="background:rgba(255,255,255,0.2);color:white;backdrop-filter:blur(10px)">💬 Start AI Chat</a>
+      </div>
+
+      <!-- User Setup (shown if no name) -->
+      <div class="setup-card" id="setupCard" style="display:none">
+        <h3 style="margin-bottom:var(--space-3);font-weight:700">👋 Let's personalize your experience</h3>
+        <input type="text" class="input" id="userName" placeholder="Enter your name...">
+        <button class="btn btn-primary w-full" onclick="saveName()">Save & Continue</button>
+      </div>
+
+      <!-- Stats Grid -->
+      <div class="dashboard-grid slide-up stagger-1">
+        <div class="stat-card blue">
+          <div class="stat-icon blue">💬</div>
+          <div class="stat-value" id="statChats">0</div>
+          <div class="stat-label">Chat Sessions</div>
+        </div>
+        <div class="stat-card purple">
+          <div class="stat-icon purple">📝</div>
+          <div class="stat-value" id="statQuizzes">0</div>
+          <div class="stat-label">Quizzes Taken</div>
+        </div>
+        <div class="stat-card green">
+          <div class="stat-icon green">🎯</div>
+          <div class="stat-value" id="statAccuracy">0%</div>
+          <div class="stat-label">Accuracy</div>
+        </div>
+        <div class="stat-card orange">
+          <div class="stat-icon orange">🔥</div>
+          <div class="stat-value" id="statStreak">0</div>
+          <div class="stat-label">Day Streak</div>
+        </div>
+      </div>
+
+      <div class="dashboard-main">
+        <div>
+          <!-- Quick Actions -->
+          <h2 style="font-size:var(--text-xl);font-weight:700;margin-bottom:var(--space-4)">Quick Actions</h2>
+          <div class="quick-actions">
+            <a href="chat.html" class="action-card">
+              <div class="action-icon">🤖</div>
+              <div class="action-label">Ask AI Tutor</div>
+              <div class="action-desc">Get explanations on any topic</div>
+            </a>
+            <a href="quiz.html" class="action-card">
+              <div class="action-icon">📝</div>
+              <div class="action-label">Take a Quiz</div>
+              <div class="action-desc">Test your knowledge</div>
+            </a>
+            <a href="resources.html" class="action-card">
+              <div class="action-icon">📚</div>
+              <div class="action-label">Find Resources</div>
+              <div class="action-desc">Discover learning materials</div>
+            </a>
+            <a href="progress.html" class="action-card">
+              <div class="action-icon">📈</div>
+              <div class="action-label">View Progress</div>
+              <div class="action-desc">Track your journey</div>
+            </a>
+          </div>
+
+          <!-- Recent Activity -->
+          <div class="activity-section" style="margin-top:var(--space-6)">
+            <h3 class="activity-title">📋 Recent Activity</h3>
+            <div class="activity-list" id="activityList">
+              <div class="empty-state" style="padding:var(--space-8)">
+                <div class="empty-state-icon">📭</div>
+                <div class="empty-state-title">No activity yet</div>
+                <div class="empty-state-text">Start chatting with AI or take a quiz to see your activity here.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sidebar -->
+        <div>
+          <div class="tips-card">
+            <h3 style="font-weight:700;margin-bottom:var(--space-4)">💡 Learning Tips</h3>
+            <div class="tip-item"><span class="tip-emoji">🎯</span><strong>Active Recall</strong> — Test yourself instead of re-reading. Take quizzes after each topic!</div>
+            <div class="tip-item"><span class="tip-emoji">🔄</span><strong>Spaced Repetition</strong> — Review topics at increasing intervals for long-term memory.</div>
+            <div class="tip-item"><span class="tip-emoji">❓</span><strong>Ask "Why"</strong> — Use the AI tutor to understand the reasoning, not just the answer.</div>
+            <div class="tip-item"><span class="tip-emoji">📊</span><strong>Track Progress</strong> — Regularly check your progress to stay motivated and focused.</div>
+          </div>
+
+          <div class="tips-card" style="margin-top:var(--space-6)">
+            <h3 style="font-weight:700;margin-bottom:var(--space-4)">🏆 Achievements</h3>
+            <div id="achievementsList">
+              <p style="color:var(--text-tertiary);font-size:var(--text-sm)">Complete activities to unlock achievements!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <p>🎓 EduMentor AI — Built for <a href="https://sdgs.un.org/goals/goal4" target="_blank">UN SDG 4: Quality Education</a></p>
+    </footer>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const user = EduStorage.getUser();
+      if (!user.name || user.name === 'Student') {
+        document.getElementById('setupCard').style.display = 'block';
+      }
+      document.getElementById('welcomeTitle').textContent = `Welcome back, ${user.name}! 👋`;
+
+      // Stats
+      const stats = EduStorage.getStats();
+      document.getElementById('statChats').textContent = stats.totalChats;
+      document.getElementById('statQuizzes').textContent = stats.totalQuizzes;
+      document.getElementById('statAccuracy').textContent = stats.accuracy + '%';
+      document.getElementById('statStreak').textContent = stats.streak;
+
+      // Activity
+      loadActivity();
+      loadAchievements();
+
+      // Update streak
+      EduStorage.updateUser({ lastActive: new Date().toISOString() });
+    });
+
+    function saveName() {
+      const name = document.getElementById('userName').value.trim();
+      if (!name) { showToast('Please enter your name', 'error'); return; }
+      EduStorage.updateUser({ name });
+      document.getElementById('setupCard').style.display = 'none';
+      document.getElementById('welcomeTitle').textContent = `Welcome, ${name}! 👋`;
+      showToast(`Nice to meet you, ${name}!`, 'success');
+    }
+
+    function loadActivity() {
+      const chats = EduStorage.getChats().slice(0, 3);
+      const quizzes = EduStorage.getQuizzes().slice(0, 3);
+      const items = [];
+      chats.forEach(c => items.push({ type: 'chat', text: `Chat: ${c.title || c.subject}`, time: c.createdAt }));
+      quizzes.forEach(q => items.push({ type: 'quiz', text: `Quiz: ${q.topic} — ${q.score}/${q.total}`, time: q.date }));
+      items.sort((a, b) => new Date(b.time) - new Date(a.time));
+
+      if (items.length) {
+        document.getElementById('activityList').innerHTML = items.slice(0, 6).map(i => `
+          <div class="activity-item">
+            <div class="activity-dot ${i.type}"></div>
+            <div class="activity-content">
+              <div class="activity-text">${i.text}</div>
+              <div class="activity-time">${timeAgo(i.time)}</div>
+            </div>
+          </div>
+        `).join('');
+      }
+    }
+
+    function loadAchievements() {
+      const progress = EduStorage.getProgress();
+      const allAchievements = [
+        { id:'first_chat', name:'First Steps', desc:'Had your first AI chat', icon:'💬' },
+        { id:'quiz_5', name:'Quiz Whiz', desc:'Completed 5 quizzes', icon:'🧠' },
+        { id:'perfect', name:'Perfectionist', desc:'Got 100% on a quiz', icon:'🌟' },
+        { id:'streak_3', name:'On Fire', desc:'3-day learning streak', icon:'🔥' },
+        { id:'chat_10', name:'Curious Mind', desc:'10 AI chat sessions', icon:'🔍' },
+        { id:'quiz_master', name:'Quiz Master', desc:'Completed 20 quizzes', icon:'🏆' }
+      ];
+      const html = allAchievements.map(a => {
+        const unlocked = progress.achievements.includes(a.id);
+        return `<div class="tip-item" style="opacity:${unlocked ? 1 : 0.4};display:flex;align-items:center;gap:var(--space-3)">
+          <span style="font-size:1.5rem">${a.icon}</span>
+          <div><strong>${a.name}</strong><br><span style="font-size:var(--text-xs);color:var(--text-tertiary)">${a.desc}</span></div>
+          ${unlocked ? '<span style="margin-left:auto;color:var(--success-500)">✓</span>' : ''}
+        </div>`;
+      }).join('');
+      document.getElementById('achievementsList').innerHTML = html;
+    }
+  </script>
+</body>
+</html>

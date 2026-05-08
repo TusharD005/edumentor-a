@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EduMentor AI - AI-Powered Personalized Learning Platform addressing SDG 4: Quality Education with chatbot tutor, adaptive quizzes, and smart recommendations.">
+  <title>EduMentor AI — Personalized Learning with AI</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <div class="brand-icon">🎓</div>
+      <span>EduMentor AI</span>
+    </a>
+    <div class="nav-links">
+      <a href="dashboard.html" class="nav-link">📊 Dashboard</a>
+      <a href="chat.html" class="nav-link">🤖 AI Tutor</a>
+      <a href="quiz.html" class="nav-link">📝 Quizzes</a>
+      <a href="resources.html" class="nav-link">📚 Resources</a>
+      <a href="progress.html" class="nav-link">📈 Progress</a>
+    </div>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()" title="Toggle theme">🌙</button>
+      <button class="btn btn-ghost" onclick="showApiKeyModal()" title="API Settings">⚙️</button>
+      <div class="nav-hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="page-container">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-particles" id="particles"></div>
+      <div class="hero-content">
+        <div class="hero-badge">🌍 UN Sustainable Development Goal 4</div>
+        <h1 class="hero-title">Learn Smarter with <span class="highlight">AI-Powered</span> Education</h1>
+        <p class="hero-desc">Your personal AI tutor that adapts to your learning style. Get instant explanations, take adaptive quizzes, and track your progress — all powered by cutting-edge AI.</p>
+        <div class="hero-actions">
+          <a href="chat.html" class="btn btn-primary">Start Learning 🚀</a>
+          <a href="#features" class="btn btn-outline">Explore Features ↓</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-value">🤖</div>
+            <div class="hero-stat-label">AI Chatbot Tutor</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-value">📝</div>
+            <div class="hero-stat-label">Adaptive Quizzes</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-value">📈</div>
+            <div class="hero-stat-label">Progress Tracking</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-value">📚</div>
+            <div class="hero-stat-label">Smart Resources</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SDG Section -->
+    <section class="sdg-section">
+      <h2 class="section-title text-gradient">SDG 4: Quality Education</h2>
+      <p class="section-subtitle">Ensuring inclusive and equitable quality education and promoting lifelong learning opportunities for all.</p>
+      <div class="grid grid-3 container">
+        <div class="sdg-card slide-up stagger-1">
+          <div class="sdg-card-icon">🌍</div>
+          <h3 class="sdg-card-title">The Problem</h3>
+          <p class="sdg-card-text">617 million children worldwide lack minimum proficiency in reading and mathematics. Access to quality tutoring remains a privilege, not a right.</p>
+        </div>
+        <div class="sdg-card slide-up stagger-2">
+          <div class="sdg-card-icon">💡</div>
+          <h3 class="sdg-card-title">Our Solution</h3>
+          <p class="sdg-card-text">EduMentor AI provides free, personalized tutoring using artificial intelligence — making quality education accessible to every student, everywhere.</p>
+        </div>
+        <div class="sdg-card slide-up stagger-3">
+          <div class="sdg-card-icon">🎯</div>
+          <h3 class="sdg-card-title">The Impact</h3>
+          <p class="sdg-card-text">By bridging the education gap with AI, we empower students to learn at their own pace, understand concepts deeply, and achieve academic success.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section" id="features">
+      <h2 class="section-title text-gradient text-center" style="font-size:var(--text-4xl);font-weight:800;margin-bottom:var(--space-3)">Powerful Features</h2>
+      <p class="section-subtitle" style="text-align:center;color:var(--text-secondary);font-size:var(--text-lg);margin-bottom:var(--space-12);max-width:600px;margin-left:auto;margin-right:auto">Everything you need for an exceptional learning experience</p>
+      <div class="grid grid-3 container">
+        <div class="feature-card slide-up stagger-1">
+          <div class="feature-icon blue">🤖</div>
+          <h3 class="feature-title">AI Chatbot Tutor</h3>
+          <p class="feature-text">Ask any academic question and get instant, detailed explanations. Like having a personal tutor available 24/7.</p>
+        </div>
+        <div class="feature-card slide-up stagger-2">
+          <div class="feature-icon purple">📝</div>
+          <h3 class="feature-title">Smart Quiz Generator</h3>
+          <p class="feature-text">AI generates personalized quizzes based on your chosen topic and difficulty level. Test your knowledge effectively.</p>
+        </div>
+        <div class="feature-card slide-up stagger-3">
+          <div class="feature-icon green">📊</div>
+          <h3 class="feature-title">Progress Dashboard</h3>
+          <p class="feature-text">Visual analytics showing your learning progress, quiz scores, streaks, and achievements over time.</p>
+        </div>
+        <div class="feature-card slide-up stagger-4">
+          <div class="feature-icon pink">📚</div>
+          <h3 class="feature-title">Resource Recommendations</h3>
+          <p class="feature-text">AI suggests the best learning resources — videos, articles, courses — tailored to your topics and skill level.</p>
+        </div>
+        <div class="feature-card slide-up stagger-5">
+          <div class="feature-icon orange">🏆</div>
+          <h3 class="feature-title">Achievements & Badges</h3>
+          <p class="feature-text">Earn badges as you learn. Track your streak, celebrate milestones, and stay motivated on your learning journey.</p>
+        </div>
+        <div class="feature-card slide-up stagger-6">
+          <div class="feature-icon cyan">🌙</div>
+          <h3 class="feature-title">Dark & Light Mode</h3>
+          <p class="feature-text">Study comfortably day or night with a beautiful, responsive interface that adapts to your preference.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+      <div class="cta-box">
+        <h2 class="cta-title">Ready to Transform Your Learning?</h2>
+        <p class="cta-text">Join EduMentor AI and experience the future of education, powered by artificial intelligence.</p>
+        <a href="dashboard.html" class="cta-btn">Get Started — It's Free 🎓</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>🎓 EduMentor AI — Built for <a href="https://sdgs.un.org/goals/goal4" target="_blank">UN SDG 4: Quality Education</a></p>
+      <p style="margin-top:var(--space-2)">Made with ❤️ for accessible learning | <a href="https://github.com/TusharD005/edumentor-ai" target="_blank">GitHub Repository</a></p>
+    </footer>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    // Generate floating particles
+    const particlesContainer = document.getElementById('particles');
+    for (let i = 0; i < 30; i++) {
+      const span = document.createElement('span');
+      span.style.left = Math.random() * 100 + '%';
+      span.style.animationDuration = (Math.random() * 15 + 10) + 's';
+      span.style.animationDelay = (Math.random() * 10) + 's';
+      span.style.width = span.style.height = (Math.random() * 4 + 2) + 'px';
+      particlesContainer.appendChild(span);
+    }
+
+    // Intersection Observer for scroll animations
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.style.animationPlayState = 'running'; observer.unobserve(e.target); } });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.slide-up, .fade-in').forEach(el => {
+      el.style.animationPlayState = 'paused';
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>
